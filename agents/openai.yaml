@@ -1,4 +1,4 @@
 interface:
   display_name: "学术寓言与每周深层意义"
-  short_description: "按领域熟悉度调整学术寓言的难度，并逐篇总结每周六篇的深层数学意义"
-  default_prompt: "使用 $write-academic-fables，按当前任务模式交付一篇学术寓言及解析，或汇总本周六篇的深层数学意义。"
+  short_description: "按读者熟悉度创作和审读学术寓言，解答追问并总结已核实的篇目"
+  default_prompt: "使用 $write-academic-fables，按本次请求或计划时段创作并审读寓言、回答追问或总结指定周期的篇目。"
